@@ -1,1 +1,5 @@
-Welcome to the js101 wiki!
+* [Lesson 2](https://github.com/Brady31027/js101/wiki/Lesson2)
+* [Pre-midterm Practice](https://github.com/Brady31027/js101/wiki/Pre-Midterm-Practice)
+* [Midterm Practice1](https://github.com/Brady31027/js101/wiki/Midterm-Practice-1---Clear-Form)
+* [Midterm Practice2](https://github.com/Brady31027/js101/wiki/Midterm-Practice-2-Password-Checker)
+* [Midterm Practice3](https://github.com/Brady31027/js101/wiki/Midterm-Practice-3-Switch)
