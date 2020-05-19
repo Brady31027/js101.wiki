@@ -1,4 +1,4 @@
-```javascript
+```html
 <!DOCTYPE html>
 <html>
     <head>
@@ -55,3 +55,38 @@
 </html>
 
 ```
+
+* 學習重點
+  * 使用 HTML event 觸發 Javascript function
+   ```html
+    <input type="password" name="confirm" id="confirm" onkeyup="checkMatch()">
+   ```
+  * 學習使用 if-else 語法
+    * 最簡單的 if 用法
+     ``` javascript
+      var a = 1;
+      if (a == 1) {
+          console.log("a is 1");
+      }
+     ```
+      * **注意** 判斷是否等於，要用 **==**
+    * 加上 else 判斷
+     ```javascript
+      var a = 1;
+      if (a == 0) {
+          console.log("a is 0");
+      } else {
+          console.log("a is not 0");
+      }
+     ```
+    * 加上 else if 判斷
+     ```javascript
+      var a = 1;
+      if (a == 0) {
+          console.log("a is 0");
+      } else if (a == 1) {
+          console.log("a is 1");
+      } else {
+          console.log("a is something else");
+      }
+     ```
