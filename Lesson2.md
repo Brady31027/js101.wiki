@@ -67,7 +67,7 @@ function clearForm() {
   ```
   * 透過 javascript 指定 HTML 物件 (tag)
   ```javascript
-    document.createElement(<tag>);
+    document.createElement(<tag ID>);
   ```
   * 透過 javascript 創建新的 HTML 物件 (tag)
   * javascript for loop (參考課程 wk3 slides)
