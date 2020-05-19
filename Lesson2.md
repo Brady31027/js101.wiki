@@ -62,6 +62,17 @@ function clearForm() {
 ```
 * 學習重點
   * 變數宣告
+  ```javascript
+    var count = 0;
+  ```
   * 透過 javascript 指定 HTML 物件 (tag)
+  ```javascript
+    document.createElement(<tag>);
+  ```
   * 透過 javascript 創建新的 HTML 物件 (tag)
-  * javascript for loop
+  * javascript for loop (參考課程 wk3 slides)
+  ```javascript
+    for(what_to_begin; when_to_stop; how_to_continue) {
+        // do something
+    }
+  ```
