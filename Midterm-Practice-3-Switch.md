@@ -63,7 +63,7 @@
 ```
 
 * 學習重點
-  * 複習 switch-case 的用法
+  * 複習 switch-case 的用法，pre-midterm practice 有比較詳細的說明
    ```javascript
      function checkSelect(el) {    
          switch(el) {
