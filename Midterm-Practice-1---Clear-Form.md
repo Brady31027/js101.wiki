@@ -1,4 +1,4 @@
-```javascript
+```HTML
 <!DOCTYPE html>
 <html>
     <head>
@@ -63,3 +63,28 @@
 </html>
 
 ```
+
+* 修改重點
+```javascript
+    function clearForm(){
+	//add explicit clears here as needed
+	var inputName = document.getElementById("firstName");
+	var inputEmail = document.getElementById("email");
+	var selectSeason = document.getElementById("season");
+	var textareaComment = document.getElementById("comment");
+	var checkboxAgree = document.getElementById("agree");
+		  
+	inputName.value = '';
+	inputEmail.value = '';
+	selectSeason.selectedIndex = 0;
+	textareaComment.value = '';
+	checkboxAgree.checked = false;
+    }
+```
+* 學習重點
+  * 透過 javascript 抓取 html tag
+   ```javascript
+     document.getElementById(<tag ID>);
+   ```
+  * 透過 javascript 清除 html tag 的值
+    * 參考 wk3 slides
