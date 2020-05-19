@@ -174,7 +174,7 @@
          ```
       * clearCount 的操作邏輯
         * 用 document.getElementById() 抓 span tag
-        * 把 span 的內容清掉，針對不同 HTML tag 該怎麼清內容，參考 wk2 slides
+        * 把 span 的內容清掉，針對不同 HTML tag 該怎麼清內容，參考 wk3 slides
          ```javascript
           spanCount.innerHTML = "";
          ```
