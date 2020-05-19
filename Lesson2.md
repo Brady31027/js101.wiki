@@ -21,6 +21,19 @@ HTML
     </body>
 </html>
 ```
+* 學習重點
+  * 如何在 HTML 檔案中匯入外部 javascript file
+  ```HTML
+    <script type="text/javascript" src="external.js"></script>
+  ```
+  * 如何在 HTML 檔案中呼叫 (Call) javascript function
+  ```HTML
+    <button type="button" class="add" onclick="buildExtraField()">Add class</button>
+  ```
+  ```HTML
+    <input type="button" name="clear" onclick="clearForm()" value="Clear Form">
+  ```
+
 
 Javascript
 
@@ -47,3 +60,8 @@ function clearForm() {
     }
 }
 ```
+* 學習重點
+  * 變數宣告
+  * 透過 javascript 指定 HTML 物件 (tag)
+  * 透過 javascript 創建新的 HTML 物件 (tag)
+  * javascript for loop
