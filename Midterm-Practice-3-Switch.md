@@ -29,7 +29,6 @@
 			break;
 		    default:
 		        alert("Something unexpected");
-			break;
                 }
             }
         </script>
@@ -62,3 +61,29 @@
 </html>
 
 ```
+
+* 學習重點
+  * 複習 switch-case 的用法
+   ```javascript
+     function checkSelect(el) {    
+         switch(el) {
+	     case "blank":
+		 alert("You didn't select anything.");
+		 break;
+  	     case "winter":
+		 alert("You selected winter");
+		 break;
+	     case "spring":
+	 	 alert("You selected spring");
+		 break;
+	     case "summer":
+		 alert("You selected summer");
+		 break;
+	     case "fall":
+		 alert("You selected fall");
+		 break;
+	     default:
+		 alert("Something unexpected");
+         }
+    }
+   ```
